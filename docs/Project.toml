@@ -1,0 +1,6 @@
+[deps]
+Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
+MichaelMallari = "eec061b3-a1cf-4ac4-b006-ef1c5c6d0359"
+
+[sources]
+MichaelMallari = {path = ".."}
