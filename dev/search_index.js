@@ -1,0 +1,3 @@
+var documenterSearchIndex = {"docs":
+[{"category":"section","location":"#MichaelMallari.jl","page":"Home","text":"","title":"MichaelMallari.jl"},{"category":"section","location":"#Installation","page":"Home","text":"using Pkg\nPkg.add(url=\"https://github.com/michaelmallari/michaelmallari.jl\")","title":"Installation"},{"category":"section","location":"#Usage","page":"Home","text":"julia> using MichaelMallari\n\njulia> hello(\"Julia\")\n\"Hello, Julia!\"","title":"Usage"},{"category":"section","location":"#API","page":"Home","text":"","title":"API"},{"category":"function","location":"#MichaelMallari.hello","page":"Home","text":"hello(name=\"world\")\n\nReturn a greeting string.\n\n\n\n\n\n","title":"MichaelMallari.hello"}]
+}
