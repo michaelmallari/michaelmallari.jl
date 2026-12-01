@@ -1,0 +1,13 @@
+name = "MichaelMallari"
+uuid = "eec061b3-a1cf-4ac4-b006-ef1c5c6d0359"
+authors = ["Michael Mallari"]
+version = "0.1.0"
+
+[compat]
+julia = "1.6"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
